@@ -609,7 +609,10 @@
           vc-dir-save-some-buffers-on-revert t ; Emacs 31
           add-log-keep-changes-together t)
   (when (boundp 'vc-auto-revert-mode)
-    (vc-auto-revert-mode)))
+    (vc-auto-revert-mode))
+
+  (when (executable-find "omnidiff")
+    (setopt diff-command "omnidiff --headless")))
 
 (use-package diff-mode
   :defer t
