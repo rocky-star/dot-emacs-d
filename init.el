@@ -364,7 +364,6 @@
   (setopt dired-auto-revert-buffer t
           dired-mouse-drag-files t
           dired-dwim-target t
-          dired-kill-when-opening-new-dired-buffer t
           dired-listing-switches "-alh --group-directories-first"
           dired-hide-details-hide-absolute-location t)) ; Emacs 31
 
